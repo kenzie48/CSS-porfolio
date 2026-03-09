@@ -1,0 +1,33 @@
+body{
+background-color: gray;
+ text-align: center;
+}
+
+
+.btns a{
+  text-decoration:none;
+	color: white; 
+	padding:25px;
+	border:1px solid white;
+	border-radius:10px;
+	background:linear-gradient(45deg,gray,#000000);
+	text-align: center;
+	margin:10px;
+	width:40px;
+	font-size:10px;
+  justify-content: space-between;
+
+    
+   
+}
+
+
+.hby{
+  color: black;
+
+ 
+}
+
+.moto{
+border:1px solid white;
+}
